@@ -14,6 +14,10 @@ export const metadata: Metadata = {
   },
   description:
     'Explore scholarship opportunities, technology awareness and student visa information. Learn, prepare and find official application resources.',
+
+  other: {
+    'google-adsense-account': 'ca-pub-8183191565231571',
+  },
 };
 
 export default function RootLayout({
@@ -23,18 +27,11 @@ export default function RootLayout({
 }) {
   return (
     <html lang="en">
-      <head>
-        <meta
-          name="google-adsense-account"
-          content="ca-pub-8183191565231571"
-        />
-      </head>
-
       <body>
         <Script
           id="google-adsense"
           async
-          strategy="beforeInteractive"
+          strategy="afterInteractive"
           src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8183191565231571"
           crossOrigin="anonymous"
         />
